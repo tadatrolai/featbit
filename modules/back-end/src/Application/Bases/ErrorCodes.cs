@@ -43,6 +43,8 @@ public static class ErrorCodes
     public const string CredentialKeyMissingOrInvalid = nameof(CredentialKeyMissingOrInvalid);
     public const string CredentialCannotBeDecrypted = nameof(CredentialCannotBeDecrypted);
     public const string QueryProviderMismatch = nameof(QueryProviderMismatch);
+    public const string MetricHasBeenMapped = nameof(MetricHasBeenMapped);
+    public const string MetricVersionNotConnected = nameof(MetricVersionNotConnected);
 
     public static string Required(string parameterName) => $"{parameterName}_is_required";
     public static string Invalid(string parameterName) => $"{parameterName}_is_invalid";

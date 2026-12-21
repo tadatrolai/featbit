@@ -81,6 +81,11 @@ public class Metric : AuditedEntity
         return Versions.Single(x => x.Id == CurrentVersionId);
     }
 
+    public bool HasVersion(Guid versionId)
+    {
+        return Versions.Any(x => x.Id == versionId);
+    }
+
     /// <summary>
     /// Sets the fields, and adds the next version, made current, when the result semantics or the contract differ from
     /// the current version. The other fields need no new version.
